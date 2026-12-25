@@ -41,7 +41,7 @@ const projects = [
     description:
       'A responsive portfolio website built with Next.js to present my skills, experience, and selected work. Designed with a clean, content-focused layout and attention to readability and SEO.',
     tags: ['Next.js', 'React', 'Responsive Design'],
-    github: 'https://github.com/sama045/',
+    github: 'https://github.com/sama045/saitip-portfolio',
     href: 'https://saitips-portfolio.vercel.app/',
     linkLabel: 'Live Demo',
   },
