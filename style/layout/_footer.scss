@@ -1,0 +1,15 @@
+.site-footer {
+  border-top: 1px solid var(--line);
+  min-height: 95px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.site-footer .brand {
+  font-size: 1.5rem;
+}
+.site-footer p {
+  color: #929488;
+  font-size: 0.62rem;
+  margin: 0;
+}

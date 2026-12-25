@@ -1,0 +1,130 @@
+
+.code-window {
+  width: 100%;
+  max-width: 460px;
+  background: #1f221c;
+  border-radius: 16px;
+  box-shadow: 0 30px 60px rgba(31, 34, 28, 0.25);
+  transform: rotate(-2deg);
+  animation: floatY 6s ease-in-out infinite;
+  overflow: hidden;
+
+  &__bar {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 14px 18px;
+    background: #2a2e26;
+
+    span {
+      width: 12px;
+      height: 12px;
+      border-radius: 50%;
+      background: #ff5f57;
+
+      &:nth-child(2) {
+        background: #febc2e;
+      }
+
+      &:nth-child(3) {
+        background: #28c840;
+      }
+    }
+
+    em {
+      margin-left: 12px;
+      font-size: 0.8rem;
+      font-style: normal;
+      color: #9aa08f;
+    }
+  }
+
+  &__body {
+    padding: 20px 18px;
+    min-height: 260px;
+    font-family: "Fira Code", "Consolas", monospace;
+    font-size: 0.9rem;
+    line-height: 1.8;
+    color: #e5e7df;
+  }
+
+  &__tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 14px 18px 18px;
+    border-top: 1px solid #343830;
+
+    span {
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 0.75rem;
+      color: #c5cc8f;
+      border: 1px solid #4a5038;
+    }
+  }
+}
+
+.code-line {
+  display: flex;
+  gap: 16px;
+  white-space: pre;
+
+  b {
+    width: 1.2rem;
+    text-align: right;
+    font-weight: 400;
+    color: #5a6050;
+    user-select: none;
+  }
+}
+
+.t-k {
+  color: #c5cc8f;
+}
+
+.t-v {
+  color: #e5e7df;
+}
+
+.t-s {
+  color: #a8c47a;
+}
+
+.t-p {
+  color: #9aa08f;
+}
+
+.code-cursor {
+  display: inline-block;
+  width: 8px;
+  height: 1.1em;
+  margin-left: 2px;
+  vertical-align: text-bottom;
+  background: #c5cc8f;
+  animation: blink 1s steps(2) infinite;
+}
+
+@keyframes blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@keyframes floatY {
+  0%,
+  100% {
+    transform: rotate(-2deg) translateY(0);
+  }
+
+  50% {
+    transform: rotate(-2deg) translateY(-12px);
+  }
+}
+
+@media (max-width: 768px) {
+  .code-window {
+    transform: none;
+    animation: none;
+  }
+}

@@ -1,0 +1,25 @@
+
+.button {
+  border-radius: 99px;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 20px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  transition:
+    transform 0.2s,
+    background 0.2s;
+  display: inline-flex;
+
+  &-dark {
+    background: var(--ink);
+    color: #fff;
+  }
+}
+
+.text-link {
+  border-bottom: 1px solid #a9aa9f;
+  padding-bottom: 7px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}

@@ -1,0 +1,23 @@
+
+@use "../abstracts" as *;
+
+.cards {
+  @include flex(row, flex-start, stretch, wrap);
+  gap: $gap;
+}
+
+.card {
+  flex: 1 1 100%;
+  padding: $gap;
+  background: #fff;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+
+  @include respond($breakpoint-md) {
+    flex: 1 1 calc(50% - #{$gap});
+  }
+
+  @include respond($breakpoint-lg) {
+    flex: 1 1 calc(33.333% - #{$gap});
+  }
+}

@@ -1,0 +1,156 @@
+.hero {
+  min-height: 690px;
+  padding-top: 10px;
+  padding-bottom: 76px;
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  align-items: center;
+  gap: 50px;
+}
+.eyebrow,
+.section-kicker,
+.hero-meta,
+.art-card-label,
+.art-caption,
+.scroll-cue,
+.project-type,
+.contact-overline {
+  font-size: 0.63rem;
+  letter-spacing: 0.13em;
+  font-weight: 700;
+}
+
+.hero-description {
+  max-width: 475px;
+  color: var(--muted);
+  font-size: 0.97rem;
+  line-height: 1.85;
+}
+.hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 27px;
+  margin-top: 34px;
+}
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 25px;
+  padding: 16px 20px;
+  border-radius: 99px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+.button:hover {
+  transform: translateY(-3px);
+}
+.button-dark {
+  background: var(--ink);
+  color: white;
+}
+.button-dark:hover {
+  background: #41483a;
+}
+.text-link {
+  font-size: 0.75rem;
+  font-weight: 700;
+  border-bottom: 1px solid #a9aa9f;
+  padding-bottom: 7px;
+}
+.text-link span {
+  margin-left: 9px;
+}
+.hero-meta {
+  display: flex;
+  gap: 28px;
+  color: #96988d;
+  margin-top: 78px;
+  font-size: 0.56rem;
+}
+.hero-art {
+  min-height: 420px;
+  position: relative;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+}
+.art-orbit {
+  position: absolute;
+  width: 330px;
+  height: 330px;
+  border: 1px solid #d9ddc8;
+  border-radius: 50%;
+}
+.orbit-two {
+  width: 440px;
+  height: 440px;
+  border-style: dashed;
+  border-color: #e1e2d9;
+  animation: slow-spin 45s linear infinite;
+}
+.art-sun {
+  width: 235px;
+  height: 235px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #dbe5a2, #b8c96b);
+  box-shadow: 0 22px 65px #9daa4a35;
+}
+.art-card {
+  position: absolute;
+  width: 225px;
+  min-height: 160px;
+  background: #fffefa;
+  border: 1px solid #ecece3;
+  padding: 23px;
+  right: 3%;
+  bottom: 13%;
+  box-shadow: 0 18px 50px #25282112;
+  transform: rotate(-5deg);
+  animation: float 6s ease-in-out infinite;
+}
+.art-card-label {
+  color: var(--muted);
+  font-size: 0.52rem;
+}
+.art-card strong {
+  display: block;
+  font-family: var(--serif);
+  font-size: 1.55rem;
+  line-height: 1.08;
+  font-weight: 400;
+  margin-top: 18px;
+}
+.art-card-mark {
+  position: absolute;
+  right: 20px;
+  top: 18px;
+  color: #9cac4e;
+  font-size: 1.4rem;
+}
+.art-caption {
+  position: absolute;
+  left: 4%;
+  bottom: 9%;
+  color: #999b90;
+  font-size: 0.5rem;
+}
+.scroll-cue {
+  position: absolute;
+  bottom: 25px;
+  left: 0;
+  color: #96988d;
+  font-size: 0.52rem;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.scroll-cue span {
+  display: inline-block;
+  width: 35px;
+  height: 1px;
+  background: #b9bbaf;
+}

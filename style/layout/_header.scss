@@ -1,0 +1,51 @@
+@use "../abstracts" as *;
+
+.site-header {
+  height: 82px;
+  padding: 0 7.2%;
+  @include flex(row, space-between, center);
+  border-bottom: 1px solid var(--line);
+}
+
+.brand {
+  letter-spacing: -4px;
+  font-size: 2rem;
+  font-weight: 800;
+
+  span {
+    color: #a3b64b;
+  }
+}
+
+.desktop-nav {
+  ul {
+    display: flex;
+    gap: 38px;
+    margin-left: 80px;
+
+    li {
+      list-style: none;
+      font-size: 1rem;
+      font-weight: 500;
+
+      a {
+        color: var(--muted);
+        transition: all 0.3s ease;
+        font-size: 0.75rem;
+        font-weight: 700;
+
+        &:hover {
+          color: var(--accent);
+        }
+      }
+    }
+  }
+}
+
+.header-cta {
+  border: 1px solid var(--ink);
+  border-radius: 99px;
+  padding: 12px 18px;
+  font-size: 0.75rem;
+  font-weight: 700;
+}

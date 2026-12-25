@@ -1,0 +1,9 @@
+.section-pad { padding-top: 118px; padding-bottom: 118px; }
+.section-kicker { color: #85877b; font-size: .59rem; }
+.section-kicker span { color: #a1b24e; margin-right: 8px; }
+.intro { border-top: 1px solid var(--line); }
+.intro-content { display: grid; grid-template-columns: 1.1fr .9fr; gap: 10%; margin-top: 53px; }
+.intro h2, .section-heading h2, .experience-layout h2, .contact-section h2 { font-size: clamp(2.8rem, 5.4vw, 4.7rem); letter-spacing: -.075em; line-height: 1.02; font-weight: 500; margin: 0; }
+.intro-text { max-width: 440px; padding-top: 10px; }
+.intro-text p, .section-heading > p, .experience-copy > p:not(.experience-years), .project-description { color: var(--muted); font-size: .9rem; line-height: 1.9; }
+.intro-text .text-link { display: inline-block; margin-top: 15px; }

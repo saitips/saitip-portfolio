@@ -1,0 +1,63 @@
+.project {
+  &-list {
+    border-top: 1px solid var(--line);
+  }
+  &-row {
+    display: grid;
+    grid-template-columns: 70px 1fr 250px;
+    gap: 20px;
+    padding: 37px 0;
+    border-bottom: 1px solid var(--line);
+    align-items: start;
+  }
+  &-number {
+    color: #a1b14e;
+    font-size: 0.7rem;
+    padding-top: 3px;
+  }
+  &-type {
+    color: #8b8d81;
+    font-size: 0.55rem;
+    margin-bottom: 13px;
+  }
+  &-main h3 {
+    font-family: var(--serif);
+    font-size: 2rem;
+    font-weight: 400;
+    margin-bottom: 12px;
+    letter-spacing: -0.04em;
+  }
+  &-description {
+    max-width: 590px;
+    font-size: 0.82rem;
+    margin-bottom: 17px;
+  }
+  &-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    font-size: 0.66rem;
+    color: var(--muted);
+    padding-top: 3px;
+
+    b {
+      color: var(--ink);
+      font-size: 1rem;
+      font-weight: 400;
+    }
+  }
+}
+
+.tag-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.tag-list span {
+  border: 1px solid var(--line);
+  border-radius: 99px;
+  padding: 6px 10px;
+  color: #77796f;
+  font-size: 0.6rem;
+}

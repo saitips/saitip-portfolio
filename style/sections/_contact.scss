@@ -1,0 +1,47 @@
+.contact {
+  &-section {
+    padding-bottom: 95px;
+  }
+
+  &-overline {
+    color: #8b8d81;
+    margin: 58px 0 20px;
+    font-size: 0.58rem;
+  }
+
+  &-section h2 {
+    font-size: clamp(3.2rem, 7vw, 6rem);
+  }
+
+  &-email {
+    display: inline-block;
+    font-family: var(--serif);
+    font-size: clamp(1.2rem, 2.3vw, 1.8rem);
+    margin-top: 40px;
+    border-bottom: 1px solid #b7b9ad;
+    padding-bottom: 9px;
+    color: var(--ink);
+
+    span {
+      font-family: var(--sans);
+      font-size: 0.9rem;
+      margin-left: 15px;
+    }
+  }
+}
+
+.social-links {
+  display: flex;
+  gap: 27px;
+  margin-top: 68px;
+  list-style: none;
+
+  a {
+    color: var(--muted);
+    font-size: 0.7rem;
+
+    &:hover {
+      color: var(--ink);
+    }
+  }
+}

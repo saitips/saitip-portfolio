@@ -1,0 +1,62 @@
+.experience {
+  &-layout {
+    display: grid;
+    grid-template-columns: 1fr 0.8fr;
+    gap: 12%;
+    h2 {
+      margin-top: 46px;
+    }
+  }
+
+  &-copy {
+    border-left: 1px solid #d4d6c8;
+    padding-left: 48px;
+  }
+  &-years {
+    font-size: 6rem;
+    letter-spacing: -0.1em;
+    line-height: 1;
+    margin: -8px 0 5px;
+    font-weight: 500;
+    span {
+      color: #a4b550;
+      font-size: 3.5rem;
+      vertical-align: top;
+    }
+  }
+
+  span {
+    color: #a4b550;
+    font-size: 3.5rem;
+    vertical-align: top;
+  }
+  &-copy {
+    h3 {
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    & > p:not(.experience-years) {
+      font-size: 0.82rem;
+    }
+  }
+
+  &-note {
+    border-top: 1px solid #d4d6c8;
+    padding-top: 16px;
+    font-size: 0.7rem !important;
+
+    h4 {
+        font-size: 1rem;
+        margin: 0.9rem 0 0.7rem;
+    }
+
+    p {
+        font-size: 0.8rem;
+    }
+    li {
+        color: var(--muted);
+        line-height: 1.9;
+    }
+  }
+}
