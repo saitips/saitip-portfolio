@@ -1,4 +1,5 @@
 import React from 'react'
+import Image from 'next/image';
 
 const projects = [
   {
@@ -8,6 +9,7 @@ const projects = [
     description:
       'A corporate content website built with WordPress, focusing on a clear content structure, maintainable components, and search-friendly foundations.',
     tags: ['WordPress', 'Custom Theme', 'PHP'],
+    thumbnail: 'images/project-nexustech-thumbnail.jpg',
     github: 'https://github.com/sama045/corporate-wp-theme',
     href: 'https://api-nexustech.nichesite.org/',
     linkLabel: 'Live Demo',
@@ -19,6 +21,7 @@ const projects = [
     description:
       'A responsive travel website concept showcasing reusable page layouts, thoughtful responsive behavior, and an SEO-conscious front-end structure.',
     tags: ['Next.js', 'React', 'SCSS'],
+    thumbnail: 'images/project-nexustech-thumbnail.jpg',
     github: 'https://github.com/sama045/corporate-wp-theme',
     href: '#contact',
     linkLabel: 'Live Demo',
@@ -30,6 +33,7 @@ const projects = [
     description:
       'A gaming magazine website concept built with a custom WordPress theme, featuring news, game listings, reviews, and guides. The design uses a neon purple and black esports theme with a modern, futuristic look and a responsive layout for easy browsing on any device.',
     tags: ['WordPress', 'Custom Theme', 'PHP', 'Responsive Design', 'UI Design'],
+    thumbnail: 'images/project-nexustech-thumbnail.jpg',
     github: 'https://github.com/sama045/corporate-wp-theme',
     href: 'https://gg-arena.gamer.free/',
     linkLabel: 'Live Demo',
@@ -41,6 +45,7 @@ const projects = [
     description:
       'A responsive portfolio website built with Next.js to present my skills, experience, and selected work. Designed with a clean, content-focused layout and attention to readability and SEO.',
     tags: ['Next.js', 'React', 'Responsive Design'],
+    thumbnail: 'images/project-portfolio-thumbnail.jpg',
     github: 'https://github.com/sama045/saitip-portfolio',
     href: 'https://saitips-portfolio.vercel.app/',
     linkLabel: 'Live Demo',
@@ -68,12 +73,15 @@ const Projects = () => {
                   {project.tags.map((tag) => <span key={tag}>{tag}</span>)}
                 </div>
               </div>
-              <div className="project-link">              
+              <div className="project-link"> 
+                <a href={project.href} target="_blank" aria-label={`${project.linkLabel}: ${project.title}`}>
+                  <img src={project.thumbnail} alt={project.title} />
+                </a>             
               <a href={project.github} target="_blank" aria-label={`${project.linkLabel}: ${project.title}`}>
-                <span>View Code</span>
+                <b>View Code</b>
               </a> |
               <a href={project.href} target="_blank" aria-label={`${project.linkLabel}: ${project.title}`}>
-                <span>{project.linkLabel}</span>
+                <b>{project.linkLabel}</b>
               </a>
               </div>
             </article>
