@@ -33,7 +33,7 @@ const projects = [
     description:
       'A gaming magazine website concept built with a custom WordPress theme, featuring news, game listings, reviews, and guides. The design uses a neon purple and black esports theme with a modern, futuristic look and a responsive layout for easy browsing on any device.',
     tags: ['WordPress', 'Custom Theme', 'PHP', 'Responsive Design', 'UI Design'],
-    thumbnail: 'images/project-nexustech-thumbnail.jpg',
+    thumbnail: 'images/project-ggarena-thumbnail.jpg',
     github: 'https://github.com/sama045/corporate-wp-theme',
     href: 'https://gg-arena.gamer.free/',
     linkLabel: 'Live Demo',
