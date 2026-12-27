@@ -10,7 +10,7 @@ const Contact = () => {
       <p><Link className="contact-email" href="mailto:saitip.s.work@gmail.com">saitip.s.work@gmail.com </Link></p>
       <ul className="social-links">
         <li><a href="https://www.linkedin.com/in/saitip-s-work/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
-        <li><a href="https://github.com/saitip-s-work" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://github.com/saitips" target="_blank" rel="noopener noreferrer">GitHub</a></li>
         <li><a href="#top" target="_blank" rel="noopener noreferrer">back to top <span aria-hidden="true">↗</span></a></li>
       </ul>
     </section>
